@@ -6,6 +6,9 @@
 ##  Users:-  
 ###  Construction workers.
 
+***
+
+
 
 
 |SI.NO|QUESTIONS|
@@ -28,3 +31,14 @@
 16)|Whether the bar should be inserted vertically or horizontally?
 17)|Whether it should be operated by remote?
 18)|Whether it should contain emergency button?
+
+## Objectives:-
+1)Safety.
+
+2)Cost efficient.
+
+3)Easy to use.
+
+4)Strength.
+
+5)Durable
