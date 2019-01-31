@@ -41,4 +41,14 @@
 
 4)Strength.
 
-5)Durable
+5)Durable.
+
+## Pair-wise comparison chart:-
+|Objectives|	Safety|	Cost efficient|	Easy to use|	Strength|	Durability|	Total|
+|----------|----------|---------------|-------------------|------------|-----------------|----------|
+|Safety	|***|	1|	1|	1|	1|	4|
+|Cost efficient|0|	***|	1|	0|	0|	1|
+|Easy to use|	0|	1|	***|	0|	0|	1|
+|Strength|	0|	1|	1|	***|	0|	2|
+|Durability|	0|	1|	1|	1|	***|	3|
+
