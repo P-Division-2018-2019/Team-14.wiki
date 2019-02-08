@@ -53,7 +53,7 @@
 ***
 
 
-## Objectives:-
+## 1.1 Objectives:-
 1)Multiple bar bending.
 
 2)Less efforts and fatigue.
@@ -75,24 +75,31 @@
 |Portability|	1|	0|	0|	***|	0|	1|
 |Semi automatic|	0|	1|	1|	1|	***|	3|
 
+## Problem definition version 1.1:-
+Design a bar bending machine which should be able bend multiple bars at a time and should be semi automatic in mode. Machine should work at low initial and operational cost .The machine should be portable and should be able to operate the with less efforts and fatigue.
+
+
 ***
 
 
-## CONSTRAINTS:-
+## 1.2 CONSTRAINTS:-
 •	It should not exceed weight more than 6 kg.
 
 •	It should not exceed the cost more than five thousand.
 
-•	It should not consume more time.
+•	It should not consume more energy.
 
-•	It should not consume more energy. 
+•	It should not consume more time. 
 
 
 
+## Problem definition version 1.2:-
+
+Design a bar bending machine which should be able bend multiple bars at a time and should be semi automatic in mode. Machine should work at low initial and operational cost .The machine should be portable and should be able to operate the with less efforts and fatigue. The machine should not weigh more then six kilograms. It should not exceed the cost more than five thousand. The machine should not consume more electric power and it should be power efficient. It should not consume more time.
 
 ***
 
-## FUNCTIONS:-
+## 1.3 FUNCTIONS:-
 •	It should be able to bend.
 
 •	It should be able to cut.
