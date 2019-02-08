@@ -54,24 +54,26 @@
 
 
 ## Objectives:-
-1)Safety.
+1)Multiple bar bending.
 
-2)Cost efficient.
+2)Less efforts and fatigue.
 
-3)Easy to use.
+3)Low initial and operational cost.
 
-4)Strength.
+4)Portability.
 
-5)Durable.
+5)Semi automatic.
+
+
 
 ## Pair-wise comparison chart:-
-|Objectives|	Safety|	Cost efficient|	Easy to use|	Strength|	Durability|	Total|
+|Objectives|  Multiple bar bending|  Less efforts and fatigue|	Low initial and operational cost|  Portability|	Semi automatic|	Total|
 |----------|----------|---------------|-------------------|------------|-----------------|----------|
-|Safety	|***|	1|	1|	1|	1|	4|
-|Cost efficient|0|	***|	1|	0|	0|	1|
-|Easy to use|	0|	1|	***|	0|	0|	1|
-|Strength|	0|	1|	1|	***|	0|	2|
-|Durability|	0|	1|	1|	1|	***|	3|
+|Multiple bar bending	|***|	1|	1|	0|	1|	3|
+|Less efforts and fatigue|0|	***|	0|	1|	0|	1|
+|Low initial and operational cost|	0|	1|	***|	1|	0|	2|
+|Portability|	1|	0|	0|	***|	0|	1|
+|Semi automatic|	0|	1|	1|	1|	***|	3|
 
 ***
 
@@ -103,4 +105,6 @@
 
 ***
 
+## PROBLEM DEFINITION:-
+Design a bar bending machine which should be able bend multiple bars at a time and should be semi automatic in mode. Machine should work at low initial and operational cost .The machine should be portable and should be able to operate the with less efforts and fatigue. The machine should not weigh more then six kilograms. It should not exceed the cost more than five thousand. The machine should not consume more electric power and it should be power efficient. It should not consume more time. The machine should be able to bend and  should be able to cut and It should be able to give finishing touch, It should be able to able to notify when the work is finished and the machine should turn off automatically when the work is done.
 
