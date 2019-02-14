@@ -12,4 +12,10 @@ Design a bar bending machine which should be able bend multiple bars at a time a
 
 ![](https://user-images.githubusercontent.com/46952673/52766916-cb6cd380-304e-11e9-99cf-2a8909c32d02.png)
 
+## GLASS BOX REPRESENTATION:-
+
 ![](https://user-images.githubusercontent.com/46952673/52767256-f0ae1180-304f-11e9-8d61-541eed3183b8.png)
+
+## FUNCTIONAL TREE:-
+
+![](https://user-images.githubusercontent.com/46952673/52767523-cf99f080-3050-11e9-9684-f86b0fc10fa4.png)
