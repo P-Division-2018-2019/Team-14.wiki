@@ -44,6 +44,6 @@ Design Idea No.1
 |Low initial and operational cost|7|
 |Semi automatic|5|
 |Less efforts and fatigue|4|
-||Portability|2|
+|Portability|2|
 
 
