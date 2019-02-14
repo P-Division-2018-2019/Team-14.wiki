@@ -11,4 +11,5 @@ Design a bar bending machine which should be able bend multiple bars at a time a
 |Number and length of bar|Buzzer|
 
 
+![![image](https://user-images.githubusercontent.com/46952673/52766916-cb6cd380-304e-11e9-99cf-2a8909c32d02.png)](![image](https://user-images.githubusercontent.com/46952673/52766916-cb6cd380-304e-11e9-99cf-2a8909c32d02.png))
 
