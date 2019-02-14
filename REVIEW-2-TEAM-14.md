@@ -30,3 +30,10 @@ Design a bar bending machine which should be able bend multiple bars at a time a
 ## FUNCTIONAL TREE:-
 
 ![](https://user-images.githubusercontent.com/46952673/52767892-d117e880-3051-11e9-877f-ff3f5bb14cd7.png)
+
+
+![](https://user-images.githubusercontent.com/46952673/52768193-ce69c300-3052-11e9-8569-18f32b6c62c6.png)
+
+![](https://user-images.githubusercontent.com/46952673/52768244-fd803480-3052-11e9-9220-caa8c3727b86.png)
+
+![](https://user-images.githubusercontent.com/46952673/52768316-36200e00-3053-11e9-9090-111032b49545.png)
