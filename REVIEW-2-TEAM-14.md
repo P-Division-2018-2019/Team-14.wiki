@@ -33,16 +33,16 @@ Design a bar bending machine which should be able bend multiple bars at a time a
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|Hold the bar|
-|Move the bar|
-|Measure the bar|
-|Bend the bar|
+|Hold the bar|Clamps|    |Fixed support|
+|Move the bar|Belt|Roller|Motor|
+|Measure the bar|Scale|Coding|
+|Bend the bar|Plate|Gear|Hydraulics|
 |Dispense the bar|
 |Move the bar to specific point|
-|Measurement to cut|
+|Measurement to cut|Scale|Coding|
 |Dispense the bar part by part|
-|Buzzer|
-|Light|
+|Buzzer|Beep sound|
+|Light|LED bulb|
 
 
 
@@ -77,3 +77,8 @@ Design a bar bending machine which should be able bend multiple bars at a time a
 ![](https://user-images.githubusercontent.com/46952673/52768244-fd803480-3052-11e9-9220-caa8c3727b86.png)
 
 ![](https://user-images.githubusercontent.com/46952673/52768316-36200e00-3053-11e9-9090-111032b49545.png)
+
+
+
+
+
