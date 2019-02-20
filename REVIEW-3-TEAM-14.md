@@ -41,8 +41,8 @@ Design Idea No.1
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|
-|Low initial and operational cost|7|
+|Multiple bar bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.
+|Low initial and operational cost|7|It doesn't require lots of money than design 2.
 |Semi automatic|5|
 |Less efforts and fatigue|4|
 |Portability|2|
