@@ -33,6 +33,7 @@
 |- Score|  | 0 |Datum|0| 8 |
 |Total|  |  16|Datum|20| 8 |
 
+The Best Concept selected is: Design Idea 3
 
 ## Justification:-
 
