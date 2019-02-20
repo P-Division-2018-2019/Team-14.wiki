@@ -41,21 +41,21 @@ Design Idea No.1
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.
-|Low initial and operational cost|7|It doesn't require lots of money than design 2.
-|Semi automatic|5|
-|Less efforts and fatigue|4|
-|Portability|2|
+|Multiple bar bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.|
+|Low initial and operational cost|7|We can construct this design in less cost.|
+|Semi automatic|5|This design doesn't requires much manual operations.|
+|Less efforts and fatigue|4|As this machine is semi automatic,it does not requires much efforts to operate it.|   
+|Portability|2|The design doesn't want much space and it is small than design 2.|
 
 Design Idea No.2
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|
-|Low initial and operational cost|7|
-|Semi automatic|5|
-|Less efforts and fatigue|4|
-|Portability|2|
+|Multiple bar bending|8|Datum|
+|Low initial and operational cost|7|Datum|
+|Semi automatic|5|Datum|
+|Less efforts and fatigue|4|Datum|
+|Portability|2|Datum|
 
 
 Design Idea No.3
