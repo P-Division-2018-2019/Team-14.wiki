@@ -24,14 +24,14 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|Multiple bar bending|8|   |    |Datum|     |
-|Low initial and operational cost|7|    |   |Datum|    |
-|Semi automatic|5|    |    |Datum|   |
-|Less efforts and fatigue|4|     |   |Datum|    |
-|Portability|2|   |  |Datum|   |
-|+ Score|
-|- Score|
-|Total|
+|Multiple bar bending|8|0   |Datum    |0   |-     |
+|Low initial and operational cost|7|++    |Datum   |+   |+    |
+|Semi automatic|5|0    |Datum    |+   |+   |
+|Less efforts and fatigue|4|0     |Datum   |+  |+    |
+|Portability|2|+   |Datum  |++   |0   |
+|+ Score|   | 16 |Datum|20|16  |
+|- Score|  | 0 |Datum|0| 8 |
+|Total|  |  16|Datum|20| 8 |
 
 
 ## Justification:-
