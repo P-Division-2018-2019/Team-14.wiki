@@ -110,7 +110,7 @@ Explanation:-
 ### Sub System 2
 |    |Sub System 1|Sub System 3|Sub System 4|
 |----|------------|------------|------------|
-|Energy Interaction|
+|Energy Interaction|No|No|No|
 |Data Interaction|
 |Material Interaction|
 |Spatial Interaction|
