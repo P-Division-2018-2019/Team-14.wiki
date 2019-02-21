@@ -103,7 +103,8 @@ Design Idea No.4
 |Material Interaction|Yes|Yes|Yes|
 |Spatial Interaction|Yes|No|No|
 
-Explanation:-
+Explanation:-In between sub system 1&2 for what length the bar should be bent is the data interaction.In between sub system 1&3,all depends on how many bars we insert. 
+
 
 
 
