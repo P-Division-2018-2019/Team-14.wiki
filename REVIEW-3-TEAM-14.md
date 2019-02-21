@@ -13,8 +13,8 @@
 |Objectives|Weightage|
 |----------|---------|
 |Multiple bars bending|8|
-|Low initial and operational cost|7|
-|Semi automatic|5|
+|Semi automatic|7|
+|Low initial and operational cost|5|
 |Less efforts and fatigue|4|
 |Portability|2|
 
@@ -25,8 +25,8 @@
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |Multiple bar bending|8|0   |Datum    |0   |-     |
-|Low initial and operational cost|7|++    |Datum   |+   |+    |
-|Semi automatic|5|0    |Datum    |+   |0 |
+|Semi automatic|7|++    |Datum   |+   |+    |
+|Low initial and operational cost|5|0    |Datum    |+   |0 |
 |Less efforts and fatigue|4|0     |Datum   |+  |+   |
 |Portability|2|+   |Datum  |++   |0   |
 |+ Score|   | 16 |Datum|20|11  |
@@ -42,8 +42,8 @@ Design Idea No.1
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Multiple bars bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.|
-|Low initial and operational cost|7|We can construct this design in less cost.|
-|Semi automatic|5|It is same as design 2|
+|Semi automatic|7|We can construct this design in less cost.|
+|Low initial and operational cost|5|It is same as design 2|
 |Less efforts and fatigue|4|As this machine is semi automatic,it does not requires much efforts to operate it.|   
 |Portability|2|The design doesn't want much space and it is small than design 2.|
 
