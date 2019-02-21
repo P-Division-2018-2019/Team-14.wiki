@@ -66,7 +66,7 @@ Design Idea No.3
 |Low initial and operational cost|7|This design is slightly costly but not as much as design 2.|
 |Semi automatic|5|This design doesn't requires much manual operations.|
 |Less efforts and fatigue|4|Special design and presence of stepper motor helps in reducing labour fatigue speacially for repeatative bending of bars.|
-|Portability|2|It is compact and light wieght.|
+|Portability|2|It is compact and light weight.|
 
 
 Design Idea No.4
@@ -121,10 +121,10 @@ Explanation:-
 ### Sub System 3
 |    |Sub System 1|Sub System 2|Sub System 4|
 |----|------------|------------|------------|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|Yes|No|No|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|Yes|Yes|No|
+|Spatial Interaction||||
 
 Explanation:-
 
@@ -132,10 +132,10 @@ Explanation:-
 ### Sub System 4
 |    |Sub System 2|Sub System 3|Sub System 4|
 |----|------------|------------|------------|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction||||
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
 
 Explanation:-
 
