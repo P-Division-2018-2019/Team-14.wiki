@@ -118,6 +118,10 @@ Explanation:-In between sub system 1&2 for what length the bar should be bent is
 
 Explanation:-
 
+In between subsystem 2,1 and 3 there is data interaction, and in between subs
+system 2 and 1 there is material interaction and in between subsystem 2 and 1 there is spatial interaction.
+
+
 
 ### Sub System 3
 |    |Sub System 1|Sub System 2|Sub System 4|
@@ -127,7 +131,8 @@ Explanation:-
 |Material Interaction|Yes|Yes|No|
 |Spatial Interaction|Yes|No|No|
 
-Explanation:-
+Explanation:-In between subsystem 3 and 1 there is energy interaction, in between 
+subsystem 3, 1 and 2 there is data interaction. In between subsystem 3, 1 and 2 there is material interaction and in between subsystem 3  and 1 there is spatial interaction.
 
 
 ### Sub System 4
