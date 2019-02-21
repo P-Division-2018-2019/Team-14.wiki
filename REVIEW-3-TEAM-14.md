@@ -124,7 +124,7 @@ Explanation:-
 |Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|Yes|No|
 |Material Interaction|Yes|Yes|No|
-|Spatial Interaction|Yes|No|Yes|
+|Spatial Interaction|Yes|No|No|
 
 Explanation:-
 
@@ -135,10 +135,10 @@ Explanation:-
 |Energy Interaction|No|No|No|
 |Data Interaction|No|No|No|
 |Material Interaction|Yes|No|No|
-|Spatial Interaction|No|No|Yes|
+|Spatial Interaction|No|No|No|
 
 Explanation:-
-
+In between sub system 1 and subsystem 2 there is material interaction .The bar(material) is transferred from the point of insertion  until  the bars are dispensed 
 
 
 
