@@ -124,7 +124,7 @@ Explanation:-
 |Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|Yes|No|
 |Material Interaction|Yes|Yes|No|
-|Spatial Interaction||||
+|Spatial Interaction|Yes|No|Yes|
 
 Explanation:-
 
