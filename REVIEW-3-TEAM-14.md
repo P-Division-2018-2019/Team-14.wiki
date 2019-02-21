@@ -111,8 +111,8 @@ Explanation:-
 |    |Sub System 1|Sub System 3|Sub System 4|
 |----|------------|------------|------------|
 |Energy Interaction|No|No|No|
-|Data Interaction|
-|Material Interaction|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|Yes|No|No|
 |Spatial Interaction|
 
 Explanation:-
