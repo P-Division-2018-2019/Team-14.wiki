@@ -130,12 +130,12 @@ Explanation:-
 
 
 ### Sub System 4
-|    |Sub System 2|Sub System 3|Sub System 4|
+|    |Sub System 1|Sub System 2|Sub System 3|
 |----|------------|------------|------------|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|No|No|No|
+|Data Interaction|No|No|No|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|Yes|
 
 Explanation:-
 
