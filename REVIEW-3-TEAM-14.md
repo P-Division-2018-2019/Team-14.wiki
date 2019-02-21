@@ -113,7 +113,7 @@ Explanation:-
 |Energy Interaction|No|No|No|
 |Data Interaction|Yes|Yes|No|
 |Material Interaction|Yes|No|No|
-|Spatial Interaction|
+|Spatial Interaction|Yes|No|No|
 
 Explanation:-
 
