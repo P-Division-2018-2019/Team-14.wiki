@@ -98,10 +98,10 @@ Design Idea No.4
 
 |    |Sub System 2|Sub System 3|Sub System 4|
 |----|------------|------------|------------|
-|Energy Interaction|
-|Data Interaction|
-|Material Interaction|
-|Spatial Interaction|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|Yes|Yes|Yes|
+|Spatial Interaction|Yes|No|No|
 
 Explanation:-
 
