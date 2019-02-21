@@ -1,6 +1,6 @@
 ## Below are the identified and prioritised objectives:-
 
-1) Multiple bar bending
+1) Multiple bars bending
 
 2) Low initial and operational cost
 
@@ -12,7 +12,7 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Multiple bar bending|8|
+|Multiple bars bending|8|
 |Low initial and operational cost|7|
 |Semi automatic|5|
 |Less efforts and fatigue|4|
@@ -41,7 +41,7 @@ Design Idea No.1
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.|
+|Multiple bars bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.|
 |Low initial and operational cost|7|We can construct this design in less cost.|
 |Semi automatic|5|It is same as design 2|
 |Less efforts and fatigue|4|As this machine is semi automatic,it does not requires much efforts to operate it.|   
@@ -51,7 +51,7 @@ Design Idea No.2
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|Datum|
+|Multiple bars bending|8|Datum|
 |Low initial and operational cost|7|Datum|
 |Semi automatic|5|Datum|
 |Less efforts and fatigue|4|Datum|
@@ -62,7 +62,7 @@ Design Idea No.3
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|The multiple bars are bent using gear mechanism which is as good as design 2.|
+|Multiple bars bending|8|The multiple bars are bent using gear mechanism which is as good as design 2.|
 |Low initial and operational cost|7|This design is slightly costly but not as much as design 2.|
 |Semi automatic|5|This design doesn't requires much manual operations.|
 |Less efforts and fatigue|4|Special design and presence of stepper motor helps in reducing labour fatigue speacially for repeatative bending of bars.|
@@ -73,7 +73,7 @@ Design Idea No.4
 
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Multiple bar bending|8|It is difficult to bend multiple bars by this mechanism.|
+|Multiple bars bending|8|It is difficult to bend multiple bars by this mechanism.|
 |Low initial and operational cost|7|This design doesn't requires much money.|
 |Semi automatic|5|It is semi automatic as design 2.|
 |Less efforts and fatigue|4|It doesn't require much effort to operate it.|
