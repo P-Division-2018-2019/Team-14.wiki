@@ -118,8 +118,9 @@ Explanation:-In between sub system 1&2 for what length the bar should be bent is
 
 Explanation:-
 
-In between subsystem 2,1 and 3 there is data interaction, and in between subs
-system 2 and 1 there is material interaction and in between subsystem 2 and 1 there is spatial interaction.
+In between subsystem 2,1 and 3 there is data interaction i.e, the number of bars to be bent, and in between subs
+system 2 and 1 there is material interaction i.e, the bars are passed through the system and in between subsystem 2 and 1 there is spatial interaction.
+
 
 
 
@@ -144,8 +145,7 @@ subsystem 3, 1 and 2 there is data interaction. In between subsystem 3, 1 and 2 
 |Spatial Interaction|No|No|No|
 
 Explanation:-
-In between sub system 1 and subsystem 2 there is material interaction .The bar(material) is transferred from the point of insertion  until  the bars are dispensed 
-
+In between sub system 1 and subsystem 2 there is material interaction .The bar(material) is transferred from the point of insertion  until  the bars are dispensed.
 
 
 
