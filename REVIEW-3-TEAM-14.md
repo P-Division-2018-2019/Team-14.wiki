@@ -52,8 +52,8 @@ Design Idea No.2
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Multiple bars bending|8|Datum|
-|Low initial and operational cost|7|Datum|
-|Semi automatic|5|Datum|
+|Semi automatic|7|Datum|
+|Low initial and operational cost|5|Datum|
 |Less efforts and fatigue|4|Datum|
 |Portability|2|Datum|
 
@@ -92,8 +92,8 @@ Design Idea No.4
 |-----|---------------|
 |1|Inserting the bars|
 |2|Bending the bars according to inserted length|
-|3|Number of bars to be bent|
-|4|Dispensing the bars|
+
+
 
 ### Interaction details:
 ### Sub System 1
