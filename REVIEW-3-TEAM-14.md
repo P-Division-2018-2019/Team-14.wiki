@@ -42,8 +42,8 @@ Design Idea No.1
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Multiple bars bending|8|The bar is bent by plate and multiple bars can be bent like in design 2.|
-|Semi automatic|7|We can construct this design in less cost.|
-|Low initial and operational cost|5|It is same as design 2|
+|Semi automatic|7|It is same as design 2.|
+|Low initial and operational cost|5|We can construct this design in less cost.|
 |Less efforts and fatigue|4|As this machine is semi automatic,it does not requires much efforts to operate it.|   
 |Portability|2|The design doesn't want much space and it is small than design 2.|
 
@@ -63,8 +63,8 @@ Design Idea No.3
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Multiple bars bending|8|The multiple bars are bent using gear mechanism which is as good as design 2.|
-|Low initial and operational cost|7|This design is slightly costly but not as much as design 2.|
-|Semi automatic|5|This design doesn't requires much manual operations.|
+|Semi automatic|7|This design doesn't requires much manual operations.|
+|Low initial and operational cost|5|This design is slightly costly but not as much as design 2.|
 |Less efforts and fatigue|4|Special design and presence of stepper motor helps in reducing labour fatigue speacially for repeatative bending of bars.|
 |Portability|2|It is compact and light weight.|
 
@@ -74,8 +74,8 @@ Design Idea No.4
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Multiple bars bending|8|It is difficult to bend multiple bars by this mechanism.|
-|Low initial and operational cost|7|This design doesn't requires much money.|
-|Semi automatic|5|It is semi automatic as design 2.|
+|Semi automatic|7|It is semi automatic as design 2.|
+|Low initial and operational cost|5|This design doesn't requires much money.|
 |Less efforts and fatigue|4|It doesn't require much effort to operate it.|
 |Portability|2|It is slightly bulky as design 2.|
 
