@@ -2,9 +2,9 @@
 
 1) Multiple bars bending
 
-2) Low initial and operational cost
+2) Semi automatic 
 
-3) Semi automatic
+3) Low initial and operational cost
 
 4) Less efforts and fatigue
 
