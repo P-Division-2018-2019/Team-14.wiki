@@ -1,6 +1,6 @@
 # NEED STATEMENT:-BAR BENDING MACHINE
 ##   Designers:- 
-###   Adarsh S T, Harsh Patil, Ashish M Bhat, Dhananjay Naik.
+###   Dhananjay Naik ,Ashish M Bhat ,Adarsh S T, Harsh Patil.
  ##  Clients:- 
 ### Exploration faculty.
 ##  Users:-  
