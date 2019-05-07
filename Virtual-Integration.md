@@ -1,8 +1,12 @@
-## Assembly of entire system:-
+
 
 ## Flow chart:-
 
 ![](https://user-images.githubusercontent.com/46952673/54347490-1ccbab00-466d-11e9-8c2f-9fefadcb7ef0.png)
+
+## Assembly:-
+![](https://user-images.githubusercontent.com/46952673/57329200-e7a17d80-7130-11e9-9be6-fd6cfaf1d6ff.png)
+
 
 ## Circuit Diagram:-
 
