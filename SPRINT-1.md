@@ -11,4 +11,4 @@ Explanation:-There is data interaction between sub system 1&2 as it decides the 
 
 ## Program:-
 
-![](https://user-images.githubusercontent.com/46952673/57318753-ad2be680-7118-11e9-8c3a-6cc8d9d6cdd9.png)
+![](https://user-images.githubusercontent.com/46952673/57324089-cc307580-7124-11e9-9183-86dfa23b9a52.png)
