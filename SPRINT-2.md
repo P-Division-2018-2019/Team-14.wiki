@@ -1,0 +1,11 @@
+
+
+
+SPRINT 2
+                          SPRINT 1
+ENERGY   INTERACTION          NO
+DATA     INTERACTION         YES
+MATERIAL INTERACTION         YES
+SPATIAL  INTERACTION         YES
+
+EXPAINATION:
